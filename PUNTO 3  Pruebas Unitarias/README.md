@@ -79,7 +79,7 @@ Se le proporciona un proyecto con varias clases que simulan un sistema de gesti√
 ./gradlew test jacocoTestReport
 
 # Ver reporte en build/reports/jacoco/html/index.html
-
+start build/reports/jacoco/html/index.htmlstart build/reports/jacoco/html/index.html
 # Verificar cobertura m√≠nima (80%)
 ./gradlew jacocoTestCoverageVerification
 

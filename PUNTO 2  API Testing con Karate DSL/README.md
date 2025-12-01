@@ -77,10 +77,6 @@ Punto2Karate/
 
 ### Paso 1: Clonar o descargar el proyecto
 
-Si tienes el proyecto, navega a la carpeta:
-```powershell
-cd "c:\Users\bladi\Downloads\Prueba Técnica Ama\Punto2Karate"
-```
 
 ### Paso 2: Descargar dependencias
 
@@ -357,38 +353,3 @@ java -version
 - Revisa los logs en `target/karate.log`
 
 ---
-
-## 📖 Recursos Adicionales
-
-- 📚 [Documentación oficial de Karate](https://github.com/karatelabs/karate)
-- 🎥 [Tutorial en video](https://www.youtube.com/results?search_query=karate+framework+tutorial)
-- 💬 [Stack Overflow - Karate](https://stackoverflow.com/questions/tagged/karate)
-
----
-
-## ✅ Checklist de Verificación
-
-- [x] Java 17 instalado
-- [x] Maven instalado
-- [x] Dependencias descargadas (`mvn clean install -DskipTests`)
-- [x] Tests ejecutados exitosamente (`mvn test`)
-- [x] Reporte HTML generado y revisado
-- [x] API Key configurada en `karate-config.js`
-
----
-
-## 👨‍💻 Autor
-
-Proyecto de prueba técnica para automatización de API con Karate Framework.
-
----
-
-## 📄 Licencia
-
-Este proyecto es de uso educativo y de prueba.
-
----
-
-**¡Felicidades! 🎉 Ahora tienes un proyecto completo de automatización con Karate.**
-
-Si tienes dudas, revisa los comentarios en los archivos `.feature` o consulta la documentación oficial.
